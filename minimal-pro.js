@@ -1,6 +1,6 @@
 /*
- * Minimal Pro UI Kit for Oracle APEX Universal Theme 1.0.0: light and dark mode
- * TechRevX, MIT License - https://github.com/aamirkhanz/apex-minimal-pro-ui-kit
+ * Minimal Pro UI Kit for Oracle APEX Universal Theme 1.0.1: light and dark mode
+ * Aamir Sohail, MIT License - https://github.com/aamirkhanz/apex-minimal-pro-ui-kit
  *
  * The look is in minimal-pro.css; this file only switches between light and dark. Without it the kit stays light,
  * or follows a class you set yourself: <html class="mp-dark"> for dark.
